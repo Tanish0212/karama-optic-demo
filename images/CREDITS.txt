@@ -1,0 +1,7 @@
+Photos from Unsplash (https://unsplash.com/license): free to use, no attribution required.
+They are stock photos, not photos of this shop. Swap them for the shop's own photos when possible.
+
+images/hero.webp: https://unsplash.com/photos/G8ioIHUDfNc
+images/photo-1.webp: https://unsplash.com/photos/aVvZJC0ynBQ
+images/photo-2.webp: https://unsplash.com/photos/GjH27_ZEjq8
+images/photo-3.webp: https://unsplash.com/photos/oqlEKLMmTNg
